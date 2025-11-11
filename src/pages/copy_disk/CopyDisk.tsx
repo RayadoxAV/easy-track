@@ -2,6 +2,7 @@
 import { useNavigate } from 'react-router';
 import './CopyDisk.css';
 import Player from '../../components/player/Player';
+import FolderSelector from '../../components/folder-selector/FolderSelector';
 
 const test = new Array(100).fill(1, 0, 99);
 
@@ -53,7 +54,7 @@ const CopyDisk: React.FC = () => {
             </tbody>
           </table>
         </div>
-        <div style={{ backgroundColor: '' }}></div>
+        <FolderSelector />
         <Player />
       </div>
       <div className="footer">

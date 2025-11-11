@@ -62,7 +62,6 @@ div.copy-disk {
       > table.tracks {
         border-collapse: collapse;
         width: 100%;
-        border: 1px solid red;
         overflow: hidden;
 
         > thead {

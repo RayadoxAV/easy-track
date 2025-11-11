@@ -4,6 +4,8 @@ div.player {
   border-top: 0.0625rem solid #efefef;
 
   > div.progress-bar {
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
     display: grid;
     grid-template-rows: 1.5rem 1.5rem;
     grid-template-columns: 3rem minmax(0, 1fr) 3rem;
