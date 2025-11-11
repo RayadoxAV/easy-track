@@ -1,0 +1,105 @@
+div.player {
+  display: grid;
+  grid-template-rows: auto auto;
+  border-top: 0.0625rem solid #efefef;
+
+  > div.progress-bar {
+    display: grid;
+    grid-template-rows: 1.5rem 1.5rem;
+    grid-template-columns: 3rem minmax(0, 1fr) 3rem;
+    grid-template-areas: 
+    "bar bar bar"
+    "current . duration";
+
+    > div.bar {
+      grid-area: bar;
+      display: flex;
+      align-items: center;
+      gap: 0.125rem;
+
+      > div.progress {
+        width: 30%;
+        height: 0.25rem;
+        background-color: #0b57d0;
+        border-radius: 0.125rem;
+      }
+      
+      > div.indicator {
+        height: 100%;
+        width: 0.25rem;
+        background-color: #0b57d0;
+        border-radius: 0.25rem;
+      }
+
+      > div.track {
+        width: 70%;
+        height: 0.25rem;
+        background-color: #efefef;
+        border-radius: 0.125rem;
+      }
+    }
+
+    > span.current {
+      grid-area: current;
+      font-family: 'Roboto Flex', serif;
+      font-size: 0.75rem;
+      line-height: 1.5rem;
+      text-align: center;
+    }
+
+    > span.duration {
+      grid-area: duration;
+      font-family: 'Roboto Flex', serif;
+      font-size: 0.75rem;
+      line-height: 1.5rem;
+      text-align: center;
+
+    }
+  }
+
+  > div.controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.25rem;
+    padding-bottom: 0.5rem;
+
+    > button {
+      background-color: #efefef;
+      padding: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 150ms cubic-bezier(0.05, 0.7, 0.1, 1);
+      border: 0.125rem solid transparent;
+      border-radius: 0.25rem;
+    }
+
+    > button.previous {
+      &:hover {
+        border-color: #e0e0e0;
+      }
+    }
+
+    > button.play {
+      width: 3rem;
+      aspect-ratio: 1;
+      border-radius: 1.5rem;
+
+      > span.material-symbols-rounded {
+        font-size: 2rem;
+      }
+      
+      &:hover {
+        border-color: #e0e0e0;
+      }
+    }
+
+    > button.next {
+      &:hover {
+        border-color: #e0e0e0;
+      }
+    }
+  }
+}
